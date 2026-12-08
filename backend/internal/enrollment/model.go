@@ -138,6 +138,8 @@ type EnrollmentView struct {
 	Review             *ReviewView          `json:"review,omitempty"`
 	History            []HistoryView        `json:"history,omitempty"`
 	SyntheticOnly      bool                 `json:"synthetic_only"`
+	PilotScope         string               `json:"pilot_scope,omitempty"`
+	DataClass          string               `json:"data_class,omitempty"`
 }
 type MutationReceipt struct {
 	OperationID     string `json:"operation_id"`
@@ -151,6 +153,7 @@ type ListItem struct {
 	Status         string      `json:"status"`
 	SubmittedAt    string      `json:"submitted_at"`
 	PhotoExpiresAt string      `json:"photo_expires_at"`
+	ReviewDecision string      `json:"review_decision,omitempty"`
 }
 type Page struct {
 	NextCursor string `json:"next_cursor,omitempty"`

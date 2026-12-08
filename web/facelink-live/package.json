@@ -1,0 +1,32 @@
+{
+  "name": "facelink-live",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite --host 127.0.0.1 --port 5178 --strictPort",
+    "preview": "vite preview --host 127.0.0.1 --port 4178 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "@xyflow/react": "^12.12.1",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

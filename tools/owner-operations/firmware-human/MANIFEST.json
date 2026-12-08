@@ -1,0 +1,34 @@
+{
+  "selected": {
+    "image": "FaceLink-ESP32S3-Human-20261208.bin",
+    "bytes": 929440,
+    "sha256": "e0a840edd0213a3c5086bdedb82c85467e0cc03ac8e8d390dde8b9a2c97ba924",
+    "built_at_path": "C:/fl-human01b",
+    "status": "BUILT_NOT_FLASHED"
+  },
+  "alternate_builds_identical_code": [
+    {
+      "sha256": "0b4b844ca75f6d266a928ff139e10b3a1ec82f18d69698c0aad76537b2f09248",
+      "path": "C:/fl-idf555/ws/out"
+    },
+    {
+      "sha256": "e4a0e460c0099860b3bec134824417b3e0fb233ba63bb7ee9ebf2fa5edc16543",
+      "path": "C:/fl-idf555/ws/out (rebuild)"
+    }
+  ],
+  "hash_difference_evidence": "Perbandingan strings: identik kecuali jam kompilasi (08:11:46/08:12:13 vs 08:44:27/08:44:56). Ukuran ketiga build sama 929.440 byte; header esptool valid.",
+  "idf_version": "v5.5.5",
+  "toolchain": "esp-x32 2601 (GCC 14.2.0)",
+  "source": "firmware/esp32s3-attendance + human-scope.patch (C:/fl-idf555/ws/src pada build ulang)",
+  "operational_cpp_base_sha256": "70715dcc82808f68705a2f4c635cd87b4d40dc298517c9d35dae4b28958a3e88",
+  "operational_cpp_human_sha256": "3d801a2ac3216437cdd76632a7da382b2b208190a28d42e15a65f3f94a4da752",
+  "rollback_app0_sha256": "df565ca7651d432f401fe4979c11c9eaac101f0a30a5b1cd79a90474fcfe2cb0",
+  "flash_range": "0x10000-0x150000 (APP0 only)",
+  "image_header": {
+    "type": "ESP32-S3",
+    "size": 929440,
+    "segments": 6,
+    "checksum": "valid",
+    "validation_hash": "valid"
+  }
+}

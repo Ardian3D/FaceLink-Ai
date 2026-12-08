@@ -1,5 +1,7 @@
 # FaceLink AI
 
+FaceLink Live tersedia di [web/facelink-live](web/facelink-live/README.md). Lihat [panduan Owner](OWNER-QUICKSTART.md) dan [catatan rilis v115](docs/RELEASE-v115.md) untuk source operasional.
+
 > Sistem absensi otomatis berbasis pengenalan wajah, kamera IoT, dan aplikasi React Native. Dibangun secara lokal terlebih dahulu, dengan perhatian khusus pada privasi dan kemudahan pengembangan.
 
 **FL-GIT02 — persiapan integrasi terisolasi; publikasi belum diizinkan.**

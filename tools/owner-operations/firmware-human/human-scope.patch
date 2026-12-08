@@ -1,0 +1,20 @@
+--- a/firmware/esp32s3-attendance/main/Operational.cpp
++++ b/firmware/esp32s3-attendance/main/Operational.cpp
+@@ -537,7 +537,7 @@
+  return post;
+ }
+ bool scanScope(){
+- return stillReady()&&pilot.active(nowUTC())&&fl::same(pilot.mode,"OFFLINE_SCOPED_FIXTURE");
++ return stillReady()&&pilot.active(nowUTC())&&(fl::same(pilot.mode,"OFFLINE_SCOPED_FIXTURE")||fl::same(pilot.mode,"HUMAN_PILOT_STAGING"));
+ }
+ void automaticScanTick(){
+  if(scan.state==fl::ScanSchedule::DISARMED)return;
+@@ -574,7 +574,7 @@
+  char id[37]={},notice[65]={},mode[32]={},extra=0;unsigned long long expiry=0;
+  int count=sscanf(command+6,"%36s %64s %31s %llu %c",id,notice,mode,&expiry,&extra);
+  bool digest=strlen(notice)==64;for(unsigned i=0;digest&&i<64;i++)digest=(notice[i]>='0'&&notice[i]<='9')||(notice[i]>='a'&&notice[i]<='f');
+- bool ok=count==4&&stillReady()&&fl::uuid(id)&&digest&&(fl::same(mode,"OFFLINE_SCOPED_FIXTURE"))&&expiry>nowUTC()&&expiry<=nowUTC()+900000;
++ bool ok=count==4&&stillReady()&&fl::uuid(id)&&digest&&(fl::same(mode,"OFFLINE_SCOPED_FIXTURE")||fl::same(mode,"HUMAN_PILOT_STAGING"))&&expiry>nowUTC()&&expiry<=nowUTC()+900000;
+  scan.stop();closeTransport();pilot.reset();if(ok){memcpy(pilot.id,id,sizeof(id));memcpy(pilot.notice,notice,sizeof(notice));memcpy(pilot.mode,mode,sizeof(mode));pilot.expires=expiry;pilot.enabled=true;}
+  fl::wipe(id,sizeof(id));fl::wipe(notice,sizeof(notice));fl::wipe(mode,sizeof(mode));Serial.println(ok?"PILOT_SCOPE_RAM_ARMED; backend admission still required":"ERR PILOT_SCOPE");
+ }

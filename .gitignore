@@ -387,3 +387,12 @@ out/
 #   dengan `git check-ignore` untuk **ketiga** ekstensi itu, bukan hanya `.db`.
 # - Rahasia yang sudah terlanjur di-commit harus dianggap bocor: rotasi
 #   kredensial, lalu bersihkan riwayat. Jangan mengandalkan penghapusan biasa.
+
+# Archives and generated third-party firmware build inputs stay local.
+/artifacts/
+/firmware/esp32s3-attendance/components/
+/firmware/esp32s3-attendance/managed_components/
+/firmware/esp32s3-attendance/sdkconfig
+
+# Raw physical-device evidence stays in the private source archive.
+/research/fl-cam03-host/evidence/device-baseline.json

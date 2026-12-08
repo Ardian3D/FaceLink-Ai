@@ -1,5 +1,7 @@
 # Status Project FaceLink AI
 
+**8 Desember 2026.** Integrasi publik menggabungkan source pre-UAT, baseline operasional OMP (termasuk OTP dan endpoint permanen), dan FaceLink Live. Alamat akun di panduan dan bukti mentah perangkat tidak ikut dipublikasikan. Riwayat sumber dipertahankan di branch lokal. Lihat [status UAT Live](web/facelink-live/docs/OPERATIONAL-UAT.md) dan [persiapan Vercel](web/facelink-live/docs/VERCEL-DEPLOYMENT.md).
+
 **Tanggal acuan dokumentasi:** 30 Oktober 2026
 **Versi dokumen:** 0.5 (rancangan berbahasa Indonesia)
 

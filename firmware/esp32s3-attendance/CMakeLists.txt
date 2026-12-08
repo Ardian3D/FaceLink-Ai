@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+set(COMPONENTS main)
+add_compile_definitions(ARDUINO_USB_MODE=1 ARDUINO_USB_CDC_ON_BOOT=0 BOARD_HAS_PSRAM)
+set(EXTRA_COMPONENT_DIRS "${CMAKE_CURRENT_LIST_DIR}/managed_components/espressif__esp_jpeg" "${CMAKE_CURRENT_LIST_DIR}/managed_components/espressif__esp32-camera" "${CMAKE_CURRENT_LIST_DIR}/managed_components/espressif__mdns")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(facelink_hardened)
